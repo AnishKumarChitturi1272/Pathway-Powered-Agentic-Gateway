@@ -1,1 +1,1 @@
-# RL-Based-Personalized-Chess-Assistant
+# Pathway-Powered Agentic Gateway
